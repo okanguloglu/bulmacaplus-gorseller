@@ -1,2 +1,3 @@
-# bulmacaplus-gorseller
-Bulmaca+ Instagram paylaşım görselleri
+# Bulmaca+ görselleri
+
+Yalnız Instagram paylaşımında kullanılan görseller. Instagram görseli buradan çeker.
